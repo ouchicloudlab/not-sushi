@@ -34,6 +34,8 @@ A short browser game (about 10 minutes): judge each plate on the conveyor belt a
 
 同じ工房の作品：[ともしびの島](https://ouchicloudlab.github.io/tomoshibi/)（ブラウザで遊べる短編ドットRPG、約1〜2時間）
 
+同じ工房の作品：[鏡もち、まだのせる](https://ouchicloudlab.github.io/kagami-mochi/)（正月の鏡もちに物を積んでいく、約5分の1ボタンゲーム）
+
 制作：ほしあかり工房（Hoshiakari Works）
 
 同じ運営者の無料計算サイト：[けいさん工房](https://keisan-kobo.github.io/)
