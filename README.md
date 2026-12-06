@@ -25,7 +25,10 @@ A short browser game (about 10 minutes): judge each plate on the conveyor belt a
 
 ## 応援・購入
 
-- 「ともしびの島」オフライン版（0円〜・応援つき）で、ほしあかり工房を応援できます：[BOOTH](https://shushi-labo.booth.pm/items/9309807) ／ [Gumroad](https://cloudlabouchi.gumroad.com/l/isle-of-the-lamplight-offline)
+ほしあかり工房のショップ：[BOOTH](https://shushi-labo.booth.pm/)
+
+- 「ともしびの島」オフライン版（0円〜・応援つき）：[BOOTH](https://shushi-labo.booth.pm/items/9309807) ／ [Gumroad](https://cloudlabouchi.gumroad.com/l/isle-of-the-lamplight-offline)
+- 「ともしびの島」サウンドトラック（全22曲・MP3）：[BOOTH](https://shushi-labo.booth.pm/items/9309890) ／ [Gumroad](https://cloudlabouchi.gumroad.com/l/isle-of-the-lamplight-ost)
 
 ---
 
