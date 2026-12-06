@@ -110,7 +110,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div id="end" hidden>
  <h2 id="endh"></h2>
  <div id="card"><div id="cres"></div><div id="cstat"></div><textarea id="shareta" readonly></textarea>
-  <div class="btnrow"><button id="bSave" class="btn sm" type="button"></button><button id="bCopy" class="btn sm" type="button"></button><button id="bAgain" class="btn" type="button"></button></div></div>
+  <div class="btnrow"><button id="bSave" class="btn sm" type="button"></button><button id="bCopy" class="btn sm" type="button"></button><button id="bAgain" class="btn" type="button"></button></div>
+  <p id="shop" hidden style="margin:10px 0 0;text-align:center;font-size:.85rem"><a id="shopA" target="_blank" rel="noopener" style="color:inherit">ほしあかり工房を応援する / Support us</a></p></div>
+<script>
+// 販売・応援ページ（BOOTH・Gumroad）ができたら SHOP_URL に入れる。空のあいだはリンクを出さない。
+(function(){var SHOP_URL='';if(!SHOP_URL)return;var a=document.getElementById('shopA');a.href=SHOP_URL;document.getElementById('shop').hidden=false;})();
+</script>
 </div>
 <script>/* js/text.js */
 // それは寿司ではない / That Is Not Sushi  台本（全10章。第1章〜第10章の皿と台詞、章名と定義、第10章の結末2通り）

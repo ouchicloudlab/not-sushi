@@ -23,6 +23,10 @@
 
 A short browser game (about 10 minutes): judge each plate on the conveyor belt as "It is sushi" or "That is not sushi", following a rule book that gains one new rule per chapter. Every judgment raises the World Sushi Rate. 10 chapters, 109 plates, 2 endings. Japanese and English.
 
+## 応援・購入
+
+- ほしあかり工房の作品の応援・購入ページ：準備中（BOOTH・Gumroad）
+
 ---
 
 同じ工房の作品：[ともしびの島](https://ouchicloudlab.github.io/tomoshibi/)（ブラウザで遊べる短編ドットRPG、約1〜2時間）
